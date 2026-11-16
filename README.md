@@ -11,8 +11,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0412-fizz-buzz) |
+| [1768-merge-strings-alternately](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0412-fizz-buzz) |
+## Two Pointers
+|  |
+| ------- |
+| [1768-merge-strings-alternately](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/1768-merge-strings-alternately) |
 <!---LeetCode Topics End-->
