@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0412-fizz-buzz) |
 | [1768-merge-strings-alternately](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Simulation
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0344-reverse-string) |
 | [1768-merge-strings-alternately](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/1768-merge-strings-alternately) |
 ## Bit Manipulation
 |  |
