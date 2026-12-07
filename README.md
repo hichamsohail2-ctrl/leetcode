@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0058-length-of-last-word](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/0412-fizz-buzz) |
 | [1768-merge-strings-alternately](https://github.com/hichamsohail2-ctrl/leetcode/tree/master/1768-merge-strings-alternately) |
